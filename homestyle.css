@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+  }
+  body {
+    height: 100vh;
+    background: linear-gradient(to top right, #fae4a7, #e0c3fc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+  }
+
+  .background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('drip.jpg') no-repeat center center/cover;
+    filter: blur(0px);
+    z-index: -1;
+    mix-blend-mode: multiply;
+  }
+    
+
+  /* Navbar Styles */
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(192, 184, 184, 0.171); /* Transparent */
+    backdrop-filter: blur(10px); /* Optional: adds a blur effect behind */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 1000;
+  }
+
+  .navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+
+  .navbar a:hover {
+    color:rgb(218, 192, 145);
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: bold;
+     height: 30px;
+  }
+  .logoimg{
+
+      position: relative;
+      width: 130px;
+      height: 70px;
+      background-image: url('cloud.jpg'); 
+      background-size: cover;
+      background-position: center;
+      transform: translateX(-100%); /* Start off-screen */
+      opacity: 0;
+      animation: slideIn 1.5s ease-out forwards;
+    }
+    @keyframes slideIn {
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+
+  .logotext{
+
+      position: absolute;
+      top: 50%; 
+      left: 50%;
+      transform: translate(29%, -9%);
+      color:rgb(231, 200, 143);
+      font-size: 16px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+      
+    } 
+ .logotext:hover{
+      color: white;
+      
+    }
+
+ 
+ 
+
+  
+  #landpage {
+
+display: inline;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem;
+z-index: 1000;
+color: rgb(255, 252, 249);
+font-size: 30px;
+  }
+#landpage :hover{
+color: wheat;
+
+
+}
+
+
+
+
+/*  responsive       */
+
+/* phones */
+@media (max-width: 375px) {
+  .navbar {
+    display: inline;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 13px;
+    margin-bottom: 5px;
+  }
+.logoimg{
+  width: 90px;      
+    height: 48px;   
+    background-size: contain no-repeat; 
+}
+.logotext{
+  font-size: 15px;
+}
+#landpage{
+  font-size: 25px;
+}
+}
+
+@media (min-width: 425px) {
+  .navbar {
+    display: inline;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+.logoimg{
+  width: 90px;      
+    height: 48px;   
+    background-size: contain no-repeat; 
+}
+.logotext{
+  font-size: 15px;
+}
+}
+
+@media (min-width: 600px) {
+  .navbar {
+    display: inline;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+.logoimg{
+  width: 90px;      
+    height: 48px;   
+    background-size: contain no-repeat; 
+}
+.logotext{
+  font-size: 15px;
+}
+}
+
+
+
+/* tablet */
+
+@media  (min-width: 768px) {
+  /* Your CSS rules for tablets here */
+  body {
+    font-size: 16px;
+  }
+  .navbar {
+    display: flex;
+    height: 80px;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 23px;
+    margin-bottom: 5px;
+  }
+}
+
+@media  (min-width: 1024px) {
+  /* Your CSS rules for tablets here */
+  body {
+    font-size: 16px;
+  }
+  .navbar {
+    display: flex;
+    height: 80px;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 22px;
+    margin-bottom: 5px;
+  }
+
+}
+
+
+/* 1440 laptop  */
+
+@media  (min-width: 1440px) {
+
+  .navbar {
+    display: flex;
+    height: 100px;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 25px;
+    margin-bottom: 5px;
+  }
+.logoimg{
+  margin-top: 20px;
+  width: 189px;      
+    height: 100px;   
+    background-size: cover no-repeat;
+}
+.logotext{
+  font-size: 25px;
+}
+
+#landpage {
+  font-size: 50px;
+    }
+}
+
+
+/* 4k  */
+
+@media  (min-width: 2560px) {
+
+  .navbar {
+    display: flex;
+    height: 240px;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 39px;
+    margin-bottom: 5px;
+  }
+.logoimg{
+  width: 390px;      
+    height: 240px;
+    margin-top: 20px;   
+    background-size: cover no-repeat;
+}
+.logotext{
+  font-size: 35px;
+}
+
+#landpage {
+ margin-top: 170px;
+  font-size: 60px;
+}
+#cloud1{
+  width: 180px;
+  height: 180px;
+}
+
+}
+
+
+
+
+
+
+

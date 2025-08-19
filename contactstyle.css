@@ -1,0 +1,170 @@
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+scroll-behavior: smooth;
+overflow-y: scroll;
+background: url("maple.jpg") no-repeat center/cover ;
+width: 100%;
+height: 100%;  }
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(85, 82, 82, 0.171); /* Transparent */
+  backdrop-filter: blur(10px); /* Optional: adds a blur effect behind */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  z-index: 1000;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+.navbar a:hover {
+  color: rgb(231, 128, 128);
+}
+.logo {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: bold;
+  height: 30px;
+}
+.logoimg{
+  position: relative;
+  width: 130px;
+  height: 70px;
+  background-image: url('cloud.jpg'); 
+  background-size: cover;
+  background-position: center;
+  transform: translateX(-100%); /* Start off-screen */
+  opacity: 0;
+  animation: slideIn 1.5s ease-out forwards;
+}
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.logotext{
+  position: absolute;
+  top: 50%; 
+  left: 50%;
+  transform: translate(29%, -9%);
+  color:#fcc3c3;
+  font-size: 16px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  
+} 
+.logotext:hover{
+  color: white;
+  
+}
+ 
+.container{
+  margin-top: 140px;
+  display: block;
+  background-color: rgba(46, 44, 44, 0.479);
+  text-align: center;
+  color:rgb(243, 188, 166) ;
+}
+ .form{
+  display: block;
+  background-color: rgba(46, 44, 44, 0.479);
+  text-align: center;
+  color:rgb(243, 188, 166) ;
+  padding-top: 16px;
+  
+ }
+ .form .div{
+  padding-top: 10px;
+  
+  
+ }
+ label{
+  font-size: 27px;
+  margin-right: 6px;}
+input{
+  font-size: 20px;
+}
+.message{
+  margin-top: 20px;
+  font-size: 25px;
+  margin-right: 6px;
+}
+#submit{
+ color: wheat;
+  margin-top: 10px;
+  background-color: rgba(0, 0, 0, 0.363);
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.dev1{
+margin-top: 150px;
+
+padding: 40px;
+display: block;
+background-color: rgba(46, 44, 44, 0.479);
+text-align: center;
+color:rgb(243, 188, 166) ;
+ }
+ .dev2{
+  padding-bottom: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+ }
+/* #photo{ */
+/* border-radius: 76.6%; */
+/* height: 150px; */
+/* border-style: groove; */
+/*  */
+
+ .socialicon a{
+  color: #ffe2e2;
+  font-size: 39px;
+ }
+ 
+ 
+ 
+ 
+
+
+
+
+ /* phones */
+@media (max-width: 600px) {
+  .navbar {
+    display: inline;
+  }
+  .nav-links {
+    display: flex; 
+    margin-top: 5px;
+    font-size: 15px;
+    margin-bottom: 5px;
+  }
+.logoimg{
+  width: 90px;      
+    height: 48px;   
+    background-size: contain no-repeat; 
+}
+.logotext{
+  font-size: 15px;
+}
+}

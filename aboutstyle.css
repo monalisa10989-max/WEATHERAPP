@@ -1,0 +1,323 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  color: #ff5858;
+background: url("sunflower.jpg") no-repeat center/cover;
+
+width: 100%;
+height: 100%;  }
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(192, 184, 184, 0.171); /* Transparent */
+  backdrop-filter: blur(10px); /* Optional: adds a blur effect behind */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  z-index: 1000;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+.navbar a:hover {
+  color: rgb(236, 240, 36);
+}
+.logo {
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: bold;
+  height: 30px;
+}
+.logoimg{
+  position: relative;
+  width: 130px;
+  height: 70px;
+  background-image: url('cloud.jpg'); 
+  background-size: cover;
+  background-position: center;
+  transform: translateX(-100%); /* Start off-screen */
+  opacity: 0;
+  animation: slideIn 1.5s ease-out forwards;
+}
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.logotext{
+  position: absolute;
+  top: 50%; 
+  left: 50%;
+  transform: translate(29%, -9%);
+  color:#f5f83d;
+  font-size: 16px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  
+} 
+.logotext:hover{
+  color: white;
+  
+}
+/* container and cards style  */
+
+.container {
+  display: flex;
+ z-index: 10000;
+  justify-content: center;
+  align-items: center;
+  font-family:' sans-serif' ;
+  margin-left: 50px;
+  margin-right: 50px;
+  opacity: 1;
+}
+
+
+
+/* Transparent Card */
+.card {
+  background: rgba(41, 31, 31, 0.349); 
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+  
+  display: block;
+  align-content: space-between;
+  text-align: center;
+ width: 400px;
+ height: 350px;
+ margin-right: 40px;
+ padding: 10px;
+ margin-top: 10%;
+ margin-bottom: 4%;
+ z-index: -1;
+ 
+ 
+}
+/* Card Content */
+.card h2 {
+  font-size: 1.8rem;
+  color: #ffffff88;
+}
+
+.card p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #f8f8f8c7;
+}
+ 
+
+/* Footer  style*/
+footer {
+  text-align: center;
+  width: 100%;
+  height: 30px;
+ 
+  background-color: #f8e160;
+  color: rgb(8, 6, 6);
+ 
+  bottom: 0px;
+  position: fixed;
+}
+
+
+
+
+
+
+
+
+/* responsive */
+
+/* phones */
+@media (max-width: 600px) {
+  
+  body {
+  background:  no-repeat contain;
+    }
+  .navbar {
+    display: inline;
+    
+  }
+  .nav-links {
+    display: grid; 
+    margin-top: 5px;
+    font-size: 10px;
+   margin-right: -42px;
+  }
+  .logoimg{
+    width: 120px;      
+      height: 70px;   
+      background-size: contain no-repeat; 
+      margin-left: 20px;
+  }
+.logotext{
+  font-size: 15px;
+}
+.container {
+  display: inline;
+  margin-left: 50px;
+  margin-right: 50px;
+  
+  
+
+}
+.card{
+width: 360px;
+height: 370px;
+}
+}
+/* tablet */
+
+@media (max-width: 768px) {
+  
+  .background{
+    background: no-repeat contain ;
+  }
+    .nav-links {
+      display: flex; 
+      
+      font-size: 15px;
+      margin-bottom: 5px;
+      margin-right: 30px;
+    }
+  .logoimg{
+    width: 120px;      
+      height: 70px;   
+      background-size: contain no-repeat; 
+      margin-left: 20px;
+  }
+  .logotext{
+    font-size: 15px;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    margin-bottom: 20px;
+    margin-top: 20px;
+  
+  }
+  .card{
+  margin-top: 100px;
+  width: 300px;
+  height: 250px;
+  }
+  .card h2{
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+  .card p{
+    font-size: 1rem;
+  }
+footer{
+  height: 30px;
+  font-size: 20px;
+}
+}
+
+@media (max-width: 1024px) {
+.background{
+  background: no-repeat contain fixed;
+}
+  .nav-links {
+    display: flex; 
+    
+    font-size: 15px;
+    margin-bottom: 5px;
+    margin-right: 30px;
+  }
+.logoimg{
+  width: 120px;      
+    height: 70px;   
+    background-size: contain no-repeat; 
+    margin-left: 20px;
+}
+.logotext{
+  font-size: 15px;
+}
+  .container {
+    display: flex;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    
+  }
+  .card{
+  margin-top: 100px;
+
+  height: 610px;
+  padding: 30px;
+  }
+
+}
+
+@media (min-width: 2560px) {
+body{
+  background:  no-repeat cover;
+}
+ .background{
+  background:  no-repeat cover;
+    }
+    .nav-links {
+      display: flex; 
+      margin-top: 5px;
+      font-size: 40px;
+      margin-bottom: 5px;
+      margin-left: 10px;
+    }
+  .logoimg{
+    width: 309px;      
+      height: 200px;   
+      background-size: contain no-repeat; 
+      margin-left: 20px;
+  }
+  .logotext{
+    font-size: 35px;
+  }
+  .container {
+    display: flex;
+    margin-left: 50px;
+    margin-right: 50px;
+   
+  }
+  .card{
+  margin-top: 300px;
+width: 900px;
+  height: 730px;
+  padding: 30px;
+  margin-left: 35px;
+  margin-right: 10px;
+  
+  }
+  .card h2{
+    font-size: 4rem;
+  }
+  .card p{
+    font-size: 2rem;
+  }
+footer{
+  height: 50px;
+  font-size: 30px;
+}
+}
+

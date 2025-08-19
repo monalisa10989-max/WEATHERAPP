@@ -1,0 +1,525 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+  }
+  body {
+    height: 100vh;
+    background: linear-gradient(to top right, #8ec5fc, #e0c3fc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    
+    font-family: Arial, sans-serif;
+  }
+
+  .background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: url('pink.jpg') no-repeat center center/cover;
+    filter: blur(0px);
+    z-index: -1;
+    mix-blend-mode: multiply;
+  }
+    
+
+  /* Navbar Styles */
+  .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(192, 184, 184, 0.171); /* Transparent */
+    backdrop-filter: blur(10px); /* Optional: adds a blur effect behind */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    z-index: 1000;
+  }
+
+  .navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+
+  .navbar a:hover {
+    color:#f159b2;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+    color: #fff;
+    font-weight: bold;
+     height: 30px;
+  }
+  .logoimg{
+
+      position: relative;
+      width: 130px;
+      height: 70px;
+      background-image: url('cloud.jpg'); 
+      background-size: cover;
+      background-position: center;
+      transform: translateX(-100%); /* Start off-screen */
+      opacity: 0;
+      animation: slideIn 1.5s ease-out forwards;
+    }
+    @keyframes slideIn {
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+
+  .logotext{
+
+      position: absolute;
+      top: 50%; 
+      left: 50%;
+      transform: translate(29%, -9%);
+      color:rgb(248, 161, 176);
+      font-size: 16px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+      
+    } 
+    .logotext:hover{
+      color: white;
+      
+    }
+
+
+  
+
+.container {
+  
+  padding: 40px;
+  align-content: center;
+  background: rgba(163, 161, 161, 0.466);
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ff92de;
+}
+.container h1{
+  font-size: 45px;
+  color: #9e3070;
+}
+.container p{
+  font-size: 20px;
+  color: rgba(39, 3, 36, 0.733);
+}
+.container input{
+  font-size: 20px;
+  border-color: #f7b7dc;
+  padding-left: 20px;
+  color: #9e3070;
+ 
+}
+
+button {
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 30%;
+  color: #f7b7dc;
+  background-color: rgba(37, 39, 41, 0.39);
+}
+button:active{
+  color: rgb(114, 109, 109);
+  background-color:#f7b7dc ;
+}
+#result{
+  color: #ffb2e8;
+  font-size: 30px;
+  padding: 10px;
+}
+#result:hover{
+  color: #ffd1f0;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* phones */
+@media (min-width: 320px) {
+
+  .nav-links {
+    display: flex;
+    margin-top: 5px;
+    font-size: 6px;
+    margin-right: -30px;
+    margin-bottom: 5px;
+    
+  }
+.logoimg{
+  width: 38px;      
+    height: 24px;   
+    background-size: contain no-repeat;
+    margin-left: -20px;
+}
+.logotext{
+  font-size: 4px;
+}
+.container{
+  margin-top: 80px;
+  width: 260px;
+  height: 410px;
+}
+#cloud{
+  font-size: 25px;
+  padding: 10px;
+  margin-top: -50px;
+  
+  
+}
+#cloud2{
+  width: 60px;
+  height: 90px;
+  margin-left: 10px;
+}
+.container p{
+  font-size: 15px;
+}
+.container input {
+  font-size: 13px;
+}
+.container button{
+  font-size: 7px;
+ 
+}
+#result{
+font-size: 15px;
+padding: 10px;
+  
+}} 
+
+@media (max-width: 600px) {
+  
+
+.background {
+  background:  no-repeat contain;
+  
+}
+
+  .navbar {
+    display: flex;
+    
+  }
+  .nav-links {
+     
+    margin-top: 5px;
+    font-size: 10px;
+    margin-bottom: 5px;
+  }
+.logoimg{
+  width: 70px;      
+    height: 48px;   
+    background-size: contain no-repeat; 
+}
+.logotext{
+  font-size: 9px;
+}
+.container{
+  margin-top: 80px;
+  width: 260px;
+  height: 410px;
+}
+#cloud{
+  font-size: 25px;
+  padding: 10px;
+  margin-top: -50px;
+  
+  
+  }
+  #cloud2{
+    width: 60px;
+    height: 90px;
+    margin-left: 10px;
+  }
+  .container p{
+    font-size: 15px;
+  }
+  .container input {
+    font-size: 13px;
+  }
+  .container button{
+    font-size: 7px;
+   
+  }
+  #result{
+  font-size: 15px;
+  padding: 10px;
+  
+  }} 
+
+
+
+/* tablet  */
+
+@media (min-width: 768px) {
+
+  .background {
+    background:  no-repeat contain;
+  }
+    .navbar {
+      display: flex;
+    }
+    .nav-links {
+      
+      margin-top: 5px;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+  .logoimg{
+      width: 100px;      
+      height: 59px;   
+      background-size: contain no-repeat; 
+  }
+  .logotext{
+    font-size: 18px;
+  }
+  .container{
+   
+    width: 340px;
+    height: 349px;
+    
+  
+  }
+  #cloud{
+    font-size: 30px;
+    padding: 10px;
+    margin-top: -50px;
+    
+    
+    }
+    #cloud2{
+      width: 100;
+      height: 90px;
+      margin-left: 10px;
+    }
+    .container p{
+      font-size: 18px;
+    }
+    .container input {
+      font-size: 13px;
+    }
+    .container button{
+      font-size: 10px;
+     
+    }
+    #result{
+    font-size: 15px;
+    padding: 10px;
+    
+    }} 
+
+
+/* laptop*/
+
+@media (min-width: 1024px) {
+
+  .background {
+    background:  no-repeat contain;
+    
+  }
+    
+    .navbar {
+      display: flex;
+     
+     
+    }
+    .nav-links {
+      
+      margin-top: 5px;
+      font-size: 30px;
+      margin-bottom: 5px;
+    }
+  .logoimg{
+      width: 216px;      
+      height: 113px;   
+      background-size: contain no-repeat; 
+  }
+  .logotext{
+    font-size: 35px;
+  }
+  .container{
+    margin-top: 20px;
+    width: 530px;
+    height: 505px;
+  }
+  #cloud{
+    font-size: 90px;
+    padding: 10px;
+    margin-top: -3px;
+    }
+    #cloud2{
+      width: 200;
+      height: 150px;
+    }
+    .container p{
+      font-size: 30px;
+    }
+    .container input {
+      font-size: 30px;
+    }
+    .container button{
+      font-size: 30px;
+      margin-left: 20px;
+    }
+    #result{
+    font-size: 30px;
+    padding: 10px;
+    
+    
+    }
+}
+
+
+@media (min-width: 1440px) {
+
+  .background {
+    background:  no-repeat contain;
+    
+  }
+  
+    .navbar {
+      display: flex;
+     
+     
+    }
+    .nav-links {
+      
+      margin-top: 5px;
+      font-size: 30px;
+      margin-bottom: 5px;
+    }
+  .logoimg{
+      width: 216px;      
+      height: 119px;   
+      background-size: contain no-repeat; 
+  }
+  .logotext{
+    font-size: 35px;
+  }
+  .container{
+    margin-top: 80px;
+    width: 710px;
+    height: 695px;
+  }
+  #cloud{
+    font-size: 100px;
+
+padding: 10px;
+margin-top: -3px;
+}
+#cloud2{
+  width: 300px;
+  height: 150px;
+}
+.container p{
+  font-size: 45px;
+}
+.container input {
+  font-size: 36px;
+}
+.container button{
+  font-size: 30px;
+  margin-left: 20px;
+}
+#result{
+font-size: 30px;
+padding: 10px;
+
+}
+
+}
+
+
+
+/* 4k  */
+@media (min-width: 2560px) {
+
+  .background {
+    background:  no-repeat contain;
+    
+  }
+  
+    .navbar {
+      display: flex;
+      
+    }
+    .nav-links {
+      
+      margin-top: 5px;
+      font-size: 35px;
+      margin-bottom: 5px;
+    }
+  .logoimg{
+      width: 216px;      
+      height: 130px;   
+      background-size: contain no-repeat; 
+  }
+  .logotext{
+    font-size: 35px;
+  }
+  .container{
+    margin-top: 80px;
+    width: 900px;
+    height: 790px;
+  }
+  #cloud{
+    font-size: 120px;
+
+    
+  }
+  #cloud2{
+    width: 400px;
+    height: 200px;
+  }
+  .container p{
+    font-size: 45px;
+  }
+ .container input {
+    font-size: 36px;
+  }
+  .container button{
+    font-size: 30px;
+    margin-left: 20px;
+  }
+  #result{
+  font-size: 30px;
+  padding: 10px;
+  
+  }
+  
+}
+
+
+
+
+
+
+
+
